@@ -1,36 +1,191 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="f7fe1705-e4ff-499f-bebf-a85c75e00329" name="Changes" comment="" />
+    <list default="true" id="f7fe1705-e4ff-499f-bebf-a85c75e00329" name="Changes" comment="Practice">
+      <change afterPath="$PROJECT_DIR$/src/ex02.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/PyLearning.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/PyLearning.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ex01.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/ex01.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "007Umesh"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/007Umesh/PyLearning.git",
+    "accountId": "e44e10b7-83af-4ad4-827f-728fd8a00589"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0001138956288498" />
+      <entry key="MS500" value="1.1626677958129181" />
+      <entry key="S2" value="1.6509736114584992" />
+      <entry key="S5" value="2.024713444945034" />
+      <entry key="S10" value="2.3499846979703385" />
+      <entry key="S30" value="2.7289203605845644" />
+      <entry key="S60" value="2.856323645822491" />
+      <entry key="M2" value="2.9674139966476702" />
+      <entry key="M5" value="3.8113496951528942" />
+      <entry key="M10" value="5.568847836931055" />
+      <entry key="M15" value="7.566306686541524" />
+      <entry key="M30" value="15.886480977741364" />
+      <entry key="H1" value="30.837839603022427" />
+      <entry key="H2" value="46.21022796688967" />
+      <entry key="H4" value="57.430851903506436" />
+      <entry key="D1" value="69.29862194543286" />
+      <entry key="W1" value="71.60679302392454" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.5119436674557628E-126" />
+      <entry key="S5" value="8.441635650402944E-51" />
+      <entry key="S10" value="1.5693134146407794E-25" />
+      <entry key="S30" value="1.1183717415672717E-8" />
+      <entry key="S60" value="1.8309508785870464E-4" />
+      <entry key="M2" value="0.02343444004621719" />
+      <entry key="M5" value="0.43074445515417464" />
+      <entry key="M10" value="1.1417077087425909" />
+      <entry key="M15" value="1.6064010594774667" />
+      <entry key="M30" value="2.432726683604115" />
+      <entry key="H1" value="3.2724009000452408" />
+      <entry key="H2" value="3.9659221285452912" />
+      <entry key="H4" value="4.429209516538898" />
+      <entry key="D1" value="4.896197087371891" />
+      <entry key="W1" value="4.984940825885662" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8706525027394136" />
+      <entry key="MS500" value="1.1317543765437779" />
+      <entry key="S2" value="1.640449902968743" />
+      <entry key="S5" value="2.0195951760803803" />
+      <entry key="S10" value="2.3470122959570596" />
+      <entry key="S30" value="2.7277667830191814" />
+      <entry key="S60" value="2.855896820054069" />
+      <entry key="M2" value="2.9901585336133816" />
+      <entry key="M5" value="4.23909357372436" />
+      <entry key="M10" value="6.706612291276766" />
+      <entry key="M15" value="9.168887176563064" />
+      <entry key="M30" value="18.315837694801118" />
+      <entry key="H1" value="34.10753477379561" />
+      <entry key="H2" value="50.17431030425707" />
+      <entry key="H4" value="61.85896858964361" />
+      <entry key="D1" value="74.19460683699084" />
+      <entry key="W1" value="76.59170270652433" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "customColor": "",
   "associatedIndex": 6
 }]]></component>
   <component name="ProjectId" id="3MnoMGGYbs6aHEpLw16yD378LK9" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.ex01.executor": "Run",
+    "Python.ex02.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
     "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.completion.inline",
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
+  <component name="RunManager" selected="Python.ex02">
+    <configuration name="ex01" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyLearning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex01.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="ex02" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyLearning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex02.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.ex02" />
+        <item itemvalue="Python.ex01" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -46,6 +201,22 @@
       <option name="presentableId" value="Default" />
       <updated>1795995644353</updated>
     </task>
+    <task id="LOCAL-00001" summary="Practice">
+      <option name="closed" value="true" />
+      <created>1795996198085</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1795996198085</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Practice" />
+    <option name="LAST_COMMIT_MESSAGE" value="Practice" />
   </component>
 </project>
