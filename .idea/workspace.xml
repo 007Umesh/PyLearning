@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f7fe1705-e4ff-499f-bebf-a85c75e00329" name="Changes" comment="Day 2 practice">
-      <change afterPath="$PROJECT_DIR$/src/logic building/factorial.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/logic building/fibonacci.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/logic building/grade.py" afterDir="false" />
+    <list default="true" id="f7fe1705-e4ff-499f-bebf-a85c75e00329" name="Changes" comment="Day 3 practice, logic building using conditions and looping">
+      <change afterPath="$PROJECT_DIR$/src/logic building/fizzbuzz.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/lambdaex.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/leapyear.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/sumofnum.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -39,61 +40,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000391976902763" />
-      <entry key="MS500" value="1.1628611378715346" />
-      <entry key="S2" value="2.259127512205491" />
-      <entry key="S5" value="4.468834327073768" />
-      <entry key="S10" value="8.147459205506635" />
-      <entry key="S30" value="19.796718438104474" />
-      <entry key="S60" value="29.346989212411813" />
-      <entry key="M2" value="39.96359533959978" />
-      <entry key="M5" value="58.87941883264625" />
-      <entry key="M10" value="82.84878356863959" />
-      <entry key="M15" value="104.76632703722386" />
-      <entry key="M30" value="160.37742689069825" />
-      <entry key="H1" value="239.66944838110373" />
-      <entry key="H2" value="329.9249546341403" />
-      <entry key="H4" value="407.4602306937418" />
-      <entry key="D1" value="503.05818761430737" />
-      <entry key="W1" value="523.4620638807501" />
+      <entry key="MS100" value="1.0001577579138963" />
+      <entry key="MS500" value="1.1737370669842186" />
+      <entry key="S2" value="1.8957839542395727" />
+      <entry key="S5" value="3.6289949417779557" />
+      <entry key="S10" value="5.96297745943118" />
+      <entry key="S30" value="11.892337582821595" />
+      <entry key="S60" value="17.443257748388785" />
+      <entry key="M2" value="23.88027772606247" />
+      <entry key="M5" value="42.96775630982922" />
+      <entry key="M10" value="70.87291652483128" />
+      <entry key="M15" value="90.38244527886496" />
+      <entry key="M30" value="140.23449505078048" />
+      <entry key="H1" value="242.49305546303137" />
+      <entry key="H2" value="395.32586475090585" />
+      <entry key="H4" value="549.4369603382444" />
+      <entry key="D1" value="763.5738848162017" />
+      <entry key="W1" value="812.4225441378585" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="5.077978466177003E-81" />
-      <entry key="S2" value="9.166664762982118E-21" />
-      <entry key="S5" value="1.284569470344597E-8" />
-      <entry key="S10" value="1.55837178132141E-4" />
-      <entry key="S30" value="0.0853685176153406" />
-      <entry key="S60" value="0.44352501265436656" />
-      <entry key="M2" value="1.1962754096492263" />
-      <entry key="M5" value="2.65156589954646" />
-      <entry key="M10" value="3.948242831209326" />
-      <entry key="M15" value="4.859242600946543" />
-      <entry key="M30" value="6.815129678045409" />
-      <entry key="H1" value="9.761323961176355" />
-      <entry key="H2" value="13.638680946800132" />
-      <entry key="H4" value="17.23436911918061" />
-      <entry key="D1" value="21.832358573054606" />
-      <entry key="W1" value="22.827170503007146" />
+      <entry key="MS100" value="1.0446153666075523E-209" />
+      <entry key="MS500" value="1.598789480298076E-42" />
+      <entry key="S2" value="3.555885928431235E-11" />
+      <entry key="S5" value="6.612704686620582E-5" />
+      <entry key="S10" value="0.008131853839451808" />
+      <entry key="S30" value="0.2010995381762719" />
+      <entry key="S60" value="0.4532460672638667" />
+      <entry key="M2" value="0.8430649141109865" />
+      <entry key="M5" value="2.8534884237768554" />
+      <entry key="M10" value="5.880566408991555" />
+      <entry key="M15" value="7.786178270789156" />
+      <entry key="M30" value="11.087464317137268" />
+      <entry key="H1" value="15.423500176862804" />
+      <entry key="H2" value="21.36822122045494" />
+      <entry key="H4" value="27.562962435700065" />
+      <entry key="D1" value="36.53658445896606" />
+      <entry key="W1" value="38.63076216648706" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9330700746111967" />
-      <entry key="MS500" value="1.147254304481509" />
-      <entry key="S2" value="2.251397348940714" />
-      <entry key="S5" value="4.440317804909253" />
-      <entry key="S10" value="8.0759215036244" />
-      <entry key="S30" value="19.776736082047773" />
-      <entry key="S60" value="29.671197878153766" />
-      <entry key="M2" value="41.034000206641686" />
-      <entry key="M5" value="61.42040438158047" />
-      <entry key="M10" value="86.70901607128698" />
-      <entry key="M15" value="109.5502869013351" />
-      <entry key="M30" value="167.1372305728074" />
-      <entry key="H1" value="249.3925632658526" />
-      <entry key="H2" value="343.5392647229872" />
-      <entry key="H4" value="424.680331073437" />
-      <entry key="D1" value="524.8877642017192" />
-      <entry key="W1" value="546.288825019976" />
+      <entry key="MS100" value="3.9115235090718035E-4" />
+      <entry key="MS500" value="0.23012654873797406" />
+      <entry key="S2" value="1.2835918969797862" />
+      <entry key="S5" value="3.225183905655633" />
+      <entry key="S10" value="5.687555236041509" />
+      <entry key="S30" value="11.93387986684605" />
+      <entry key="S60" value="17.78836399142748" />
+      <entry key="M2" value="24.65354765900435" />
+      <entry key="M5" value="45.76878360082705" />
+      <entry key="M10" value="76.70730734667386" />
+      <entry key="M15" value="98.1283960210408" />
+      <entry key="M30" value="151.28905575972956" />
+      <entry key="H1" value="257.88644952319373" />
+      <entry key="H2" value="416.66915109236584" />
+      <entry key="H4" value="576.9827117457803" />
+      <entry key="D1" value="800.1065542992138" />
+      <entry key="W1" value="851.052713895867" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -120,6 +121,10 @@
     "Python.ex6.executor": "Run",
     "Python.factorial.executor": "Run",
     "Python.fibonacci.executor": "Run",
+    "Python.fizzbuzz.executor": "Run",
+    "Python.lambdaex.executor": "Run",
+    "Python.leapyear.executor": "Run",
+    "Python.sumofnum.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -141,79 +146,7 @@
       <recent name="C:\Users\Umesh\PycharmProjects\PyLearning\src\logic building" />
     </key>
   </component>
-  <component name="RunManager" selected="Python.fibonacci">
-    <configuration name="ex4" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PyLearning" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex4.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="ex5" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PyLearning" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex5.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration name="factorial" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
-      <module name="PyLearning" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="DEBUG_JUST_MY_CODE" value="false" />
-      <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/factorial.py" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
+  <component name="RunManager" selected="Python.lambdaex">
     <configuration name="fibonacci" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PyLearning" />
       <option name="ENV_FILES" value="" />
@@ -238,7 +171,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="grade" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="fizzbuzz" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PyLearning" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -247,13 +180,85 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="C:\Users\Umesh\PycharmProjects\PyLearning\src\logic building\grade.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/fizzbuzz.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="lambdaex" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyLearning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/lambdaex.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="leapyear" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyLearning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/leapyear.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="sumofnum" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="PyLearning" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/sumofnum.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -264,11 +269,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python.lambdaex" />
+        <item itemvalue="Python.leapyear" />
+        <item itemvalue="Python.fizzbuzz" />
+        <item itemvalue="Python.sumofnum" />
         <item itemvalue="Python.fibonacci" />
-        <item itemvalue="Python.factorial" />
-        <item itemvalue="Python.grade" />
-        <item itemvalue="Python.ex5" />
-        <item itemvalue="Python.ex4" />
       </list>
     </recent_temporary>
   </component>
@@ -311,7 +316,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796088209295</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Day 3 practice, logic building using conditions and looping">
+      <option name="closed" value="true" />
+      <created>1796175082031</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796175082031</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -321,6 +334,7 @@
     <MESSAGE value="Practice" />
     <MESSAGE value="Day 1" />
     <MESSAGE value="Day 2 practice" />
-    <option name="LAST_COMMIT_MESSAGE" value="Day 2 practice" />
+    <MESSAGE value="Day 3 practice, logic building using conditions and looping" />
+    <option name="LAST_COMMIT_MESSAGE" value="Day 3 practice, logic building using conditions and looping" />
   </component>
 </project>
