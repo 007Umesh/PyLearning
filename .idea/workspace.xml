@@ -4,11 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f7fe1705-e4ff-499f-bebf-a85c75e00329" name="Changes" comment="Day 1">
-      <change afterPath="$PROJECT_DIR$/src/ex3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ex4.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ex5.py" afterDir="false" />
+    <list default="true" id="f7fe1705-e4ff-499f-bebf-a85c75e00329" name="Changes" comment="Day 4 practice, logic building">
+      <change afterPath="$PROJECT_DIR$/src/logic building/argskwargsex.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/decoratorex.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/duplicatenum.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/fibfun.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/first_unique.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/lettercount.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/palindrome.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/wordcount.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/logic building/wordcountusingdictfun.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ex01.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/ex01.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,61 +46,61 @@
 }</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0004988754159367" />
-      <entry key="S2" value="1.3225653339481502" />
-      <entry key="S5" value="2.2225803321650184" />
-      <entry key="S10" value="2.915403382419659" />
-      <entry key="S30" value="4.089689686392627" />
-      <entry key="S60" value="6.196558684817134" />
-      <entry key="M2" value="9.971800393903546" />
-      <entry key="M5" value="15.390705520264582" />
-      <entry key="M10" value="19.511840780100577" />
-      <entry key="M15" value="25.10012660947869" />
-      <entry key="M30" value="49.95820385280624" />
-      <entry key="H1" value="94.7915919498398" />
-      <entry key="H2" value="144.97947802881814" />
-      <entry key="H4" value="185.32336095271873" />
-      <entry key="D1" value="231.8345678298266" />
-      <entry key="W1" value="241.3611746376882" />
+      <entry key="MS100" value="1.0063018887439228" />
+      <entry key="MS500" value="1.3629895699759735" />
+      <entry key="S2" value="1.7761998180220047" />
+      <entry key="S5" value="1.9036275044748803" />
+      <entry key="S10" value="1.950957335236268" />
+      <entry key="S30" value="2.3168919020720593" />
+      <entry key="S60" value="4.683063019758411" />
+      <entry key="M2" value="11.623070896782588" />
+      <entry key="M5" value="32.522579471042064" />
+      <entry key="M10" value="56.21284997766289" />
+      <entry key="M15" value="71.78951497154378" />
+      <entry key="M30" value="100.27057461717492" />
+      <entry key="H1" value="126.31942625984672" />
+      <entry key="H2" value="145.24157262262838" />
+      <entry key="H4" value="158.13977113196017" />
+      <entry key="D1" value="344.3493717444854" />
+      <entry key="W1" value="743.1897440612838" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="3.2425803580831624E-151" />
-      <entry key="S2" value="2.3862870637728936E-38" />
-      <entry key="S5" value="8.934887214643677E-16" />
-      <entry key="S10" value="2.989128169658116E-8" />
-      <entry key="S30" value="0.003103474484379092" />
-      <entry key="S60" value="0.05570883668125812" />
-      <entry key="M2" value="0.23602719479458545" />
-      <entry key="M5" value="0.5613350972332259" />
-      <entry key="M10" value="0.7674724039821164" />
-      <entry key="M15" value="0.9672723979698149" />
-      <entry key="M30" value="2.0934400670102895" />
-      <entry key="H1" value="4.5630628932611845" />
-      <entry key="H2" value="7.458527490959013" />
-      <entry key="H4" value="9.76812549385592" />
-      <entry key="D1" value="12.381271610144108" />
-      <entry key="W1" value="12.909393040355837" />
+      <entry key="MS100" value="1.0972203051417834E-308" />
+      <entry key="MS500" value="2.5943283978790754E-62" />
+      <entry key="S2" value="5.522885356148594E-16" />
+      <entry key="S5" value="1.3700574670611363E-6" />
+      <entry key="S10" value="0.0021599433501923934" />
+      <entry key="S30" value="0.4082125262744865" />
+      <entry key="S60" value="1.993306146080494" />
+      <entry key="M2" value="5.309374470698718" />
+      <entry key="M5" value="13.096421963967291" />
+      <entry key="M10" value="20.6908604380225" />
+      <entry key="M15" value="25.273765494390222" />
+      <entry key="M30" value="32.926074523976006" />
+      <entry key="H1" value="39.27456551807958" />
+      <entry key="H2" value="43.597307509968694" />
+      <entry key="H4" value="46.331852958245385" />
+      <entry key="D1" value="79.10632757621916" />
+      <entry key="W1" value="147.46541133444813" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9138314502294005" />
-      <entry key="MS500" value="0.9823853098977575" />
-      <entry key="S2" value="1.2612209272858557" />
-      <entry key="S5" value="2.129552452411567" />
-      <entry key="S10" value="2.8418032001208995" />
-      <entry key="S30" value="4.054126399406285" />
-      <entry key="S60" value="6.216413193996167" />
-      <entry key="M2" value="10.169333573004064" />
-      <entry key="M5" value="15.922676699388632" />
-      <entry key="M10" value="20.25984475414129" />
-      <entry key="M15" value="26.05146880361946" />
-      <entry key="M30" value="52.038218392678765" />
-      <entry key="H1" value="99.34344514092174" />
-      <entry key="H2" value="152.4300608945861" />
-      <entry key="H4" value="195.08662154900227" />
-      <entry key="D1" value="244.21486359979352" />
-      <entry key="W1" value="254.27042354403085" />
+      <entry key="MS100" value="0.9583570827937249" />
+      <entry key="MS500" value="1.3463554208322925" />
+      <entry key="S2" value="1.7700197202440318" />
+      <entry key="S5" value="1.9009066130710295" />
+      <entry key="S10" value="1.9514754131786212" />
+      <entry key="S30" value="2.7045155281029905" />
+      <entry key="S60" value="6.61761785459501" />
+      <entry key="M2" value="16.843230677141445" />
+      <entry key="M5" value="45.51909152065741" />
+      <entry key="M10" value="76.81976108407552" />
+      <entry key="M15" value="96.99346218137708" />
+      <entry key="M30" value="133.1503402121373" />
+      <entry key="H1" value="165.5661580687522" />
+      <entry key="H2" value="188.82336722808245" />
+      <entry key="H4" value="204.46333540541718" />
+      <entry key="D1" value="423.45278453929023" />
+      <entry key="W1" value="890.6542693374614" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -112,17 +119,25 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.argskwargsex.executor": "Run",
+    "Python.duplicatenum.executor": "Run",
     "Python.ex01.executor": "Run",
     "Python.ex02.executor": "Run",
     "Python.ex3.executor": "Run",
     "Python.ex4.executor": "Run",
     "Python.ex5.executor": "Run",
+    "Python.fibfun.executor": "Run",
+    "Python.first_unique.executor": "Run",
+    "Python.lettercount.executor": "Run",
+    "Python.palindrome.executor": "Run",
+    "Python.wordcount.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
@@ -133,8 +148,8 @@
     "to.speed.mode.migration.done": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.ex5">
-    <configuration name="ex01" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.wordcount">
+    <configuration name="duplicatenum" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PyLearning" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -143,13 +158,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex01.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/duplicatenum.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -158,7 +173,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="ex02" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="lettercount" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PyLearning" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -167,13 +182,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex02.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/lettercount.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -182,7 +197,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="ex3" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="palindrome" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PyLearning" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -191,13 +206,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex3.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/palindrome.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -206,7 +221,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="ex4" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="wordcount" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PyLearning" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -215,13 +230,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex4.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/wordcount.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -230,7 +245,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="ex5" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="wordcountusingdictfun" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PyLearning" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -239,13 +254,13 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/src/logic building" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/ex5.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/logic building/wordcountusingdictfun.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -256,11 +271,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.ex5" />
-        <item itemvalue="Python.ex4" />
-        <item itemvalue="Python.ex3" />
-        <item itemvalue="Python.ex02" />
-        <item itemvalue="Python.ex01" />
+        <item itemvalue="Python.wordcount" />
+        <item itemvalue="Python.wordcountusingdictfun" />
+        <item itemvalue="Python.lettercount" />
+        <item itemvalue="Python.palindrome" />
+        <item itemvalue="Python.duplicatenum" />
       </list>
     </recent_temporary>
   </component>
